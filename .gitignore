@@ -1,0 +1,19 @@
+# Entorno Virtual
+venv/
+.venv/
+env/
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+
+# Python caché
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
